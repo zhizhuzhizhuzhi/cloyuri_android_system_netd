@@ -1,0 +1,8 @@
+{
+  "path": "system/netd",
+  "repository": "cloyuri_android_system_netd",
+  "source_revision": "e9155fcbf036298eb589638ba08e2b7cec429d10",
+  "history": "current source snapshot; upstream ancestry is not included",
+  "excluded_files": [],
+  "verified_upstream_test_keys": []
+}
